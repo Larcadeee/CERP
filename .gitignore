@@ -1,0 +1,11 @@
+.DS_Store
+*.log
+
+# Local dependency and tool caches (each app also has its own .gitignore)
+.npm-cache/
+node_modules/
+
+.env
+.env.*
+!.env.example
+.DS_Store
